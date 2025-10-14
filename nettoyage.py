@@ -7,3 +7,7 @@ df.drop(df[df['age'] < 0 | df['email'].str.contains(r'[^@]+@[^@]+\.[^@]+')].inde
 
 df2 = pd.read_csv("viewing_data.csv")
 df2.dropna()
+df2["customer_id"].cumsum()
+
+print (df2['customer_id'], df2['viewing_duration'])
+
